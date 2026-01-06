@@ -1,0 +1,1 @@
+<img {{ $attributes }} src="{{ asset('images/Logo Universitas Bengkulu.png') }}" alt="Logo Universitas Bengkulu">
